@@ -1,0 +1,7 @@
+# Chart input and review
+
+Use a PNG or JPEG with a regular Cartesian plot. Read examples/axes.json in the repository or use this schema. {"x":{"pixels":[100,900],"values":[0,10],"label":"Time"},"y":{"pixels":[600,50],"values":[0,100],"label":"Value"},"series":[{"name":"A","color":"#126778","min_area":8,"max_area":2000,"tolerance":28,"opening":0,"join":false}]}. Pixel coordinates start at the upper left. Endpoints also bound the search rectangle. Set scale to log for positive log axes. For connected curves, grayscale, bars, overlaps or weak contrast supply each series' pixels as [[x,y],...] measured at marker centers or bar tops. Automatic segmentation targets isolated color markers. The two sensitivity columns describe a half-pixel perturbation, not confidence intervals. Check the axis direction and range manually. Supply --calibration axes.json during inspect, or complete the plan from the measured axes before build.
+
+## Verification
+
+The inspect plan is UTF-8 JSON. Use an existing source file, a separate plan copy and a new output directory per build. Only run plans created locally for the current task. A digest check detects later changes to the main input and exported files. Re-inspect if any supporting input changes. LibreOffice renders the first twelve pages when installed and requested. Its line breaks, font substitution and formula behavior may differ from Microsoft Office and WPS. Browser review is local. For the live view only, live.html reads state.js in its own directory.

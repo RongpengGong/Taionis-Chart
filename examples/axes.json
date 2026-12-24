@@ -1,0 +1,34 @@
+{
+  "x": {
+    "pixels": [
+      134,
+      1053
+    ],
+    "values": [
+      0,
+      10
+    ],
+    "label": "Time (min)"
+  },
+  "y": {
+    "pixels": [
+      595,
+      77
+    ],
+    "values": [
+      0,
+      100
+    ],
+    "label": "Signal (a.u.)"
+  },
+  "series": [
+    {
+      "name": "North",
+      "color": "#126778"
+    },
+    {
+      "name": "South",
+      "color": "#BB4F31"
+    }
+  ]
+}
